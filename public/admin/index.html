@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Print &amp; Paint · Admin Studio</title>
+  <link id="admin-favicon" rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./admin.css" />
+</head>
+<body>
+  <!-- Login Gate -->
+  <div id="login-screen" class="login-screen" hidden>
+    <div class="login-card">
+      <div class="login-brand">
+        <img id="login-logo" src="/logo.svg" alt="Print &amp; Paint Logo" class="login-logo" />
+        <div>
+          <div class="topbar-title"><span>Print</span> &amp; Paint</div>
+          <div class="topbar-sub">Admin Studio · Защитен вход</div>
+        </div>
+      </div>
+
+      <form id="login-form" autocomplete="on">
+        <div class="field">
+          <label for="login-username">Потребителско име</label>
+          <input type="text" id="login-username" name="username" class="input input-mono" required autocomplete="username" placeholder="username" />
+        </div>
+        <div class="field">
+          <label for="login-password">Парола</label>
+          <div class="pass-wrap">
+            <input type="password" id="login-password" name="password" class="input input-mono" required autocomplete="current-password" placeholder="••••••••••••" />
+            <button type="button" id="toggle-pass" class="pass-toggle" title="Покажи/скрий паролата">👁️</button>
+          </div>
+        </div>
+
+        <div id="login-error" class="login-error" hidden></div>
+
+        <button type="submit" id="login-submit" class="btn btn-primary" style="width:100%;padding:11px;margin-top:6px">
+          🔐 Вход в Админ Панела
+        </button>
+      </form>
+
+      <div class="login-footer">
+        <a href="../">← Обратно към сайта</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin App Wrapper (hidden until authenticated) -->
+  <div id="admin-app" hidden>
+    <!-- Top Header -->
+    <header class="admin-topbar">
+      <div class="topbar-left">
+        <img id="topbar-logo" src="/logo.svg" alt="Logo" class="topbar-logo" />
+        <div>
+          <div class="topbar-title"><span>Print</span> &amp; Paint <small>Admin Studio</small></div>
+          <div class="topbar-sub" id="topbar-sub">Редакция на модели, категории, текстове, езици и снимки</div>
+        </div>
+        <span id="env-badge" class="env-badge">PHP LIVE</span>
+      </div>
+
+      <div class="topbar-right">
+        <span id="save-status" class="save-status saved">✓ Запазено</span>
+        <button id="btn-save" class="btn btn-primary" type="button" title="Ctrl+S">
+          💾 Запази промените
+        </button>
+        <a href="../" target="_blank" class="btn btn-secondary">🌐 Отвори сайта ↗</a>
+        <button id="btn-build" class="btn btn-amber" type="button" hidden>🔨 Build за Хостинг</button>
+        <button id="btn-logout" class="btn btn-secondary btn-sm" type="button" title="Изход">
+          🚪 Изход (<span id="user-label"></span>)
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <div class="admin-shell">
+      <!-- Sidebar -->
+      <aside class="admin-sidebar">
+        <nav class="admin-nav" id="admin-nav">
+          <button class="nav-item" data-tab="live" type="button">
+            <span class="nav-ico">🔴</span>
+            <span>LIVE Стрийм</span>
+            <span class="nav-badge" id="badge-live">OFF</span>
+          </button>
+          <button class="nav-item active" data-tab="models" type="button">
+            <span class="nav-ico">🗿</span>
+            <span>Модели / Каталог</span>
+            <span class="nav-badge" id="badge-models">0</span>
+          </button>
+          <button class="nav-item" data-tab="categories" type="button">
+            <span class="nav-ico">🏷️</span>
+            <span>Категории</span>
+            <span class="nav-badge" id="badge-categories">0</span>
+          </button>
+          <button class="nav-item" data-tab="translations" type="button">
+            <span class="nav-ico">🌍</span>
+            <span>Езици &amp; Преводи</span>
+            <span class="nav-badge" id="badge-langs">2</span>
+          </button>
+          <button class="nav-item" data-tab="services" type="button">
+            <span class="nav-ico">⚡</span>
+            <span>Услуги</span>
+            <span class="nav-badge" id="badge-services">0</span>
+          </button>
+          <button class="nav-item" data-tab="workshop" type="button">
+            <span class="nav-ico">🛠️</span>
+            <span>Работилничка</span>
+            <span class="nav-badge" id="badge-workshop">0</span>
+          </button>
+          <button class="nav-item" data-tab="stats" type="button">
+            <span class="nav-ico">📊</span>
+            <span>Hero Статистики</span>
+          </button>
+          <button class="nav-item" data-tab="team" type="button">
+            <span class="nav-ico">👥</span>
+            <span>Екип &amp; Контакти</span>
+          </button>
+          <button class="nav-item" data-tab="settings" type="button">
+            <span class="nav-ico">⚙️</span>
+            <span>Настройки &amp; SEO</span>
+          </button>
+          <button class="nav-item" data-tab="media" type="button">
+            <span class="nav-ico">🖼️</span>
+            <span>Медия файлове</span>
+            <span class="nav-badge" id="badge-media">0</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer-box" id="sidebar-tip-box">
+          <div class="sidebar-tip-title">💡 Информация:</div>
+          <p id="sidebar-tip-text" style="line-height:1.45">
+            Всички промени се записват в <code>data/site-data.json</code> и се виждат веднага на сайта.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Main Dynamic Content -->
+      <main class="admin-main" id="admin-main">
+        <div class="loading-box">Зареждане на данните…</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Model Editor Modal -->
+  <div class="modal-backdrop" id="model-modal" hidden>
+    <div class="modal-panel modal-xl">
+      <div class="modal-header">
+        <h3 id="model-modal-title">Редакция на модел</h3>
+        <button class="modal-close" id="model-modal-close" type="button">✕</button>
+      </div>
+      <div class="modal-body" id="model-modal-body"></div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" id="model-modal-cancel" type="button">Отказ</button>
+        <button class="btn btn-primary" id="model-modal-save" type="button">✓ Приложи към каталога</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Media Picker Modal -->
+  <div class="modal-backdrop" id="media-picker-modal" hidden>
+    <div class="modal-panel modal-lg">
+      <div class="modal-header">
+        <h3>Избор на изображение от Медия Библиотека</h3>
+        <button class="modal-close" id="media-picker-close" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="picker-toolbar">
+          <input type="text" id="picker-search" class="input" placeholder="Търси файл по име…" />
+          <label class="btn btn-primary">
+            ⬆ Качи нова снимка
+            <input type="file" id="picker-upload-input" accept="image/*" multiple hidden />
+          </label>
+        </div>
+        <div class="media-grid" id="picker-media-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Build Output Modal -->
+  <div class="modal-backdrop" id="build-modal" hidden>
+    <div class="modal-panel modal-md">
+      <div class="modal-header">
+        <h3>🔨 Production Build (<code>dist/</code>)</h3>
+        <button class="modal-close" id="build-modal-close" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="build-status-msg" class="build-status">Стартиране на <code>npm run build</code>…</div>
+        <pre id="build-log" class="build-log"></pre>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" id="build-modal-ok" type="button">Затвори</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Bottom Upload Progress Tray -->
+  <div id="upload-tray" class="upload-tray" hidden aria-live="polite">
+    <div class="upload-tray-head">
+      <div class="upload-tray-title-wrap">
+        <span id="upload-tray-title" class="upload-tray-title">📤 Качване на снимки…</span>
+        <span id="upload-tray-meta" class="upload-tray-meta">0% · 0 KB/s</span>
+      </div>
+      <div class="upload-tray-btns">
+        <button type="button" id="upload-tray-toggle" class="upload-tray-btn" title="Свий/Разгъни">▾</button>
+        <button type="button" id="upload-tray-close" class="upload-tray-btn" title="Затвори">✕</button>
+      </div>
+    </div>
+    <div class="upload-total-bar">
+      <div id="upload-total-fill" class="upload-total-fill" style="width:0%"></div>
+    </div>
+    <div class="upload-pipeline" id="upload-pipeline">
+      <div class="pipe-step" id="pipe-compress">
+        <span class="pipe-num">1</span>
+        <span>🗜️ Компресиране</span>
+      </div>
+      <span class="pipe-arrow" aria-hidden="true">→</span>
+      <div class="pipe-step" id="pipe-upload">
+        <span class="pipe-num">2</span>
+        <span>⬆️ Качване</span>
+      </div>
+      <span class="pipe-arrow" aria-hidden="true">→</span>
+      <div class="pipe-step" id="pipe-done">
+        <span class="pipe-num">3</span>
+        <span>✅ Готово</span>
+      </div>
+    </div>
+    <div id="upload-savings-banner" class="upload-savings-banner" hidden></div>
+    <div id="upload-tray-list" class="upload-tray-list"></div>
+  </div>
+
+  <!-- Toast -->
+  <div id="admin-toast" class="admin-toast"></div>
+
+  <script src="./admin.js"></script>
+</body>
+</html>

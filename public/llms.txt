@@ -1,0 +1,37 @@
+# Print & Paint
+
+> Print & Paint offers professional 8K SLA resin 3D printing, artisan hand painting of miniatures and collector statues, 3D sculpting, and laser engraving in Sofia, Bulgaria.
+
+Last updated: 2026-12-06
+
+## Key Pages
+
+- [Homepage (Bulgarian)](https://printnpaint.net/): Main portfolio, catalog, services, workshop workflow, and custom order form.
+- [Version (EN)](https://printnpaint.net/?lang=en): Localized storefront and catalog.
+- [Structured Catalog Data (JSON)](https://printnpaint.net/data/site-data.json): Complete machine-readable catalog, categories, services, and multilingual translations.
+- [XML Sitemap](https://printnpaint.net/sitemap.xml): Canonical URLs and catalog image index.
+
+## Services
+
+- **3D Printing**: Ultra-sharp 8K resin printing (SLA) for fine miniatures, plus heavy-duty FDM printing for larger props and dioramas.
+- **Hand Painting & Airbrushing**: Master painter finishes with acrylics, smooth airbrush gradients, shading, weathering, NMM, and protective UV sealants.
+- **3D Modeling & Sculpting**: Custom character creation based on your concept art, photo references, or tabletop miniatures, optimized for clean printing.
+- **Laser Engraving & Cutting**: High-precision laser processing of hardwoods, acrylics, plaques, and multi-layered architectural relief panels.
+
+## Featured Catalog
+
+- [PNP-001 — Cyber Ronin · Neo-Tokyo](https://printnpaint.net/#figure:cyber-samurai): Scale 1/6 (32 cm); Tech: 8K SLA Resin + UV Cured.
+- [PNP-002 — Verdant Wyrm · The Ancient](https://printnpaint.net/#figure:mythic-dragon): Scale 1/8 (38 cm крилен размах); Tech: 8K SLA смола + Подсилена каменна основа.
+- [PNP-003 — Elara · Sorceress of Astrella](https://printnpaint.net/#figure:anime-sorceress): Scale 1/6 (29 cm); Tech: 8K SLA + Прозрачна цветна смола за кристалите.
+- [PNP-004 — The Iron Paladin · Lord of Cinder](https://printnpaint.net/#figure:gothic-crusader): Scale 1/10 (22 cm с основа); Tech: 8K Смола + Микро-текстурирана основа.
+- [PNP-005 — Ironclad-07 · Vanguard Class Titan](https://printnpaint.net/#figure:scifi-titan-mech): Scale 1/12 (26 cm тежка артилерия); Tech: Хибриден 8K SLA + Инженерен FDM за ставите.
+- [PNP-006 — Arch-Fiend Ignis · Underworld General](https://printnpaint.net/#figure:eldritch-demon): Scale 1/6 (35 cm масивен бюст & тяло); Tech: 8K SLA Смола с висока плътност.
+- [PNP-007 — Nexus Mandala · 8-Layer Woodcraft](https://printnpaint.net/#figure:laser-mandala): Scale 45 x 45 cm (Дебелина 32 мм); Tech: Прецизно лазерно рязане & гравиране (0.05mm фокус).
+- [PNP-008 — Beastmaster Sculpt · Digital Master](https://printnpaint.net/#figure:custom-3d-sculpt): Scale Дигитален модел (Готов за печат); Tech: ZBrush, Blender, Sub-division sculpting, Оптимизация на топологията.
+
+## Contact & Custom Orders
+
+- [Order Request Form](https://printnpaint.net/#contact): Request a quote by Reference ID (e.g. PNP-001) or custom idea with STL/OBJ/image attachments.
+- Email: contact@printnpaint.net
+- Peyo Videv (3D Printing & Engineering): +359 898 624 880
+- Hristo Stanilov (Artist & Master Painter): +359 885 852 169

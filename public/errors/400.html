@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="bg" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>400 · Заявката не може да бъде обработена | Print &amp; Paint</title>
+  <link id="err-fav" rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="stylesheet" href="/errors/error.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="ambient-grid" aria-hidden="true"></div>
+
+  <main class="error-wrap">
+    <a href="/" class="brand-top" aria-label="Print &amp; Paint">
+      <div class="brand-icon"><img id="err-logo" src="/logo.svg" alt="Print &amp; Paint Logo" width="30" height="30" /></div>
+      <span><span>Print</span> &amp; Paint</span>
+    </a>
+
+    <section class="error-card" role="alert">
+      <div class="error-kicker" id="err-kicker">HTTP 400 · НЕВАЛИДНА ЗАЯВКА</div>
+      <h1 class="error-code">400</h1>
+      <h2 class="error-title" id="err-title">Заявката не може да бъде обработена</h2>
+      <p class="error-desc" id="err-desc">Сървърът не успя да разбере изпратената заявка. Проверете адреса или опитайте отново от началната страница.</p>
+
+      <div class="error-actions">
+        <a href="/" class="btn btn-primary" id="btn-home">← Към Начало</a>
+        <a href="/#collection" class="btn btn-secondary" id="btn-col">Разгледай Колекцията</a>
+        <a href="/#contact" class="btn btn-secondary" id="btn-cnt">Свържи се с нас</a>
+      </div>
+    </section>
+
+    <footer class="error-foot">
+      Print &amp; Paint Studio · <a href="mailto:contact@printnpaint.net">contact@printnpaint.net</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("pnp_lang") === "en") {
+          document.documentElement.lang = "en";
+          document.title = "400 · Invalid Request | Print & Paint";
+          document.getElementById("err-kicker").textContent = "HTTP 400 · BAD REQUEST";
+          document.getElementById("err-title").textContent = "Invalid Request";
+          document.getElementById("err-desc").textContent = "The server could not understand your request. Please check the URL or return to the homepage.";
+          document.getElementById("btn-home").textContent = "← Back to Home";
+          document.getElementById("btn-col").textContent = "Explore Collection";
+          document.getElementById("btn-cnt").textContent = "Contact Us";
+        }
+        fetch("/data/site-data.json", { cache: "no-store" })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (d) {
+            var logo = d && d.siteConfig && d.siteConfig.logo;
+            if (!logo) return;
+            var img = document.getElementById("err-logo");
+            if (img) img.src = logo;
+            var fav = document.getElementById("err-fav");
+            if (fav) fav.href = logo;
+          })
+          .catch(function () {});
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>

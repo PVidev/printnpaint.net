@@ -1,0 +1,13 @@
+# https://printnpaint.net/
+User-agent: *
+Allow: /
+
+# Private / non-indexed
+Disallow: /admin/
+Disallow: /panel
+Disallow: /order.php
+Disallow: /data/backups/
+Disallow: /errors/
+
+# Sitemap
+Sitemap: https://printnpaint.net/sitemap.xml

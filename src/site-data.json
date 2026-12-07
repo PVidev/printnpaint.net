@@ -1,0 +1,882 @@
+{
+  "languages": [
+    {
+      "code": "bg",
+      "label": "BG",
+      "name": "Български",
+      "isDefault": true
+    },
+    {
+      "code": "en",
+      "label": "EN",
+      "name": "English",
+      "isDefault": false
+    }
+  ],
+  "siteConfig": {
+    "name": "Print & Paint",
+    "brandFirst": "Print",
+    "brandRest": "& Paint",
+    "logo": "/assets/favicon.png",
+    "heroBg": "/assets/hero-bg.jpg",
+    "ogImage": "/og-image.jpg",
+    "sidebarWorkshopImg": "/assets/workshop-airbrush.jpg",
+    "email": "contact@printnpaint.net",
+    "authorDev": "PVidev Dev.",
+    "authorDevUrl": "https://pvidev.dev/",
+    "liveStream": {
+      "enabled": false,
+      "url": "https://www.tiktok.com/@print.and.paint/live",
+      "label": {
+        "bg": "LIVE",
+        "en": "LIVE"
+      }
+    },
+    "seo": {
+      "bg": {
+        "title": "Print & Paint — 3D Принтиране, Ръчно Оцветяване и Художествено Студио | София",
+        "description": "Print & Paint предлага професионално 8K SLA смолено 3D принтиране, ръчно рисуване на миниатюри и статуетки, 3D скулптуриране и лазерно гравиране в София, България."
+      },
+      "en": {
+        "title": "Print & Paint — 3D Printing, Hand Painting & Custom Art Studio | Sofia",
+        "description": "Print & Paint offers professional 8K SLA resin 3D printing, artisan hand painting of miniatures and collector statues, 3D sculpting, and laser engraving in Sofia, Bulgaria."
+      }
+    },
+    "socials": [
+      {
+        "id": "facebook",
+        "name": "Facebook",
+        "handle": "Print & Paint",
+        "icon": "f",
+        "url": "https://www.facebook.com/profile.php?id=100075994116320",
+        "enabled": true
+      },
+      {
+        "id": "instagram",
+        "name": "Instagram",
+        "handle": "@print.paint",
+        "icon": "◎",
+        "url": "https://www.instagram.com/print.paint",
+        "enabled": true
+      },
+      {
+        "id": "youtube",
+        "name": "YouTube",
+        "handle": "@Print-And-Paint",
+        "icon": "▶",
+        "url": "https://www.youtube.com/@Print-And-Paint",
+        "enabled": true
+      },
+      {
+        "id": "tiktok",
+        "name": "TikTok",
+        "handle": "@print.and.paint",
+        "icon": "♫",
+        "url": "https://www.tiktok.com/@print.and.paint",
+        "enabled": true
+      }
+    ]
+  },
+  "heroStats": [
+    {
+      "value": "66+",
+      "label": {
+        "bg": "Завършени проекта",
+        "en": "Finished projects"
+      }
+    },
+    {
+      "value": "8K / SLA",
+      "label": {
+        "bg": "SLA & FDM технологии",
+        "en": "SLA & FDM hardware"
+      }
+    },
+    {
+      "value": "100%",
+      "label": {
+        "bg": "Ръчно оцветяване",
+        "en": "Handcrafted detailing"
+      }
+    },
+    {
+      "value": "5+",
+      "label": {
+        "bg": "Години професионален опит",
+        "en": "Years professional experience"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "games",
+      "label": {
+        "bg": "Игри & Sci-Fi",
+        "en": "Games & Sci-Fi"
+      }
+    },
+    {
+      "id": "fantasy",
+      "label": {
+        "bg": "Фентъзи",
+        "en": "Fantasy & Lore"
+      }
+    },
+    {
+      "id": "anime",
+      "label": {
+        "bg": "Аниме & Манга",
+        "en": "Anime & Manga"
+      }
+    },
+    {
+      "id": "laser",
+      "label": {
+        "bg": "Лазерно Гравиране",
+        "en": "Laser Engraving"
+      }
+    },
+    {
+      "id": "modeling",
+      "label": {
+        "bg": "3D Моделиране",
+        "en": "3D Modeling"
+      }
+    }
+  ],
+  "catalogData": [
+    {
+      "id": "cyber-samurai",
+      "codeId": "PNP-001",
+      "category": "games",
+      "scale": "1/6 (32 cm)",
+      "tech": "8K SLA Resin + UV Cured",
+      "timeHours": 42,
+      "cover": "/assets/cyber-samurai.jpg",
+      "i18n": {
+        "bg": {
+          "name": "Cyber Ronin · Neo-Tokyo",
+          "franchise": "Cyberpunk 2077 / Оригинален концепт",
+          "finish": "Аерограф, NMM металик, UV светещи неонови акценти",
+          "desc": "Колекционерска статуетка с изключителна детайлност. Изработена на 8K смолен 3D принтер с дебелина на слоя едва 0.025мм. Всяка плоча от кибер бронята е ръчно полирана, грундирана и оцветена с акрилни бои от висок клас с добавени UV луминисцентни очертания."
+        },
+        "en": {
+          "name": "Cyber Ronin · Neo-Tokyo",
+          "franchise": "Cyberpunk 2077 / Original Concept",
+          "finish": "Airbrush, NMM metallic, UV reactive neon cyber accents",
+          "desc": "Collector grade miniature statue with exceptional detail. Printed on an 8K resin 3D printer with 0.025mm layer thickness. Every armor plate is hand polished, primed, and shaded using premium acrylics with vibrant UV luminescent contours."
+        }
+      },
+      "photos": [
+        {
+          "src": "/assets/cyber-samurai.jpg",
+          "title": {
+            "bg": "Основен ракурс",
+            "en": "Front Perspective"
+          }
+        },
+        {
+          "src": "/assets/cyber-samurai.jpg",
+          "title": {
+            "bg": "Детайл броня & катана",
+            "en": "Armor & Katana Detail"
+          }
+        },
+        {
+          "src": "/assets/cyber-samurai.jpg",
+          "title": {
+            "bg": "Текстури и патина",
+            "en": "Texture & Shading"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mythic-dragon",
+      "codeId": "PNP-002",
+      "category": "fantasy",
+      "scale": "1/8 (38 cm крилен размах)",
+      "tech": "8K SLA смола + Подсилена каменна основа",
+      "timeHours": 54,
+      "cover": "/assets/mythic-dragon.jpg",
+      "i18n": {
+        "bg": {
+          "name": "Verdant Wyrm · The Ancient",
+          "franchise": "Dark Fantasy / Ancient Wyrm",
+          "finish": "Многослойно нанасяне на люспи, вътрешно огнено сияние, суха четка",
+          "desc": "Импозантен древен дракон, кацнал върху развалините на готическа катедрала. Гръдният кош е изпълнен с градиентна техника за илюзия на изригваща магма, а люспите преливат между изумрудено зелено и обсидианово черно."
+        },
+        "en": {
+          "name": "Verdant Wyrm · The Ancient",
+          "franchise": "Dark Fantasy / Ancient Wyrm",
+          "finish": "Multi-layered scale washing, internal fiery chest glow, dry-brushing",
+          "desc": "Imposing ancient dragon perched upon the ruins of a gothic cathedral. The chest incorporates an advanced gradient technique simulating erupting magma, while the scales transition from emerald green to obsidian black."
+        }
+      },
+      "photos": [
+        {
+          "src": "/assets/mythic-dragon.jpg",
+          "title": {
+            "bg": "Диорама с готическа арка",
+            "en": "Gothic Arch Diorama"
+          }
+        },
+        {
+          "src": "/assets/mythic-dragon.jpg",
+          "title": {
+            "bg": "Гръден кош с лава ефект",
+            "en": "Molten Core Glow"
+          }
+        },
+        {
+          "src": "/assets/mythic-dragon.jpg",
+          "title": {
+            "bg": "Криле и текстури на люспите",
+            "en": "Wings & Scales Detailing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "anime-sorceress",
+      "codeId": "PNP-003",
+      "category": "anime",
+      "scale": "1/6 (29 cm)",
+      "tech": "8K SLA + Прозрачна цветна смола за кристалите",
+      "timeHours": 36,
+      "cover": "/assets/anime-sorceress.jpg",
+      "i18n": {
+        "bg": {
+          "name": "Elara · Sorceress of Astrella",
+          "franchise": "Astrella Lore / Оригинално Аниме",
+          "finish": "Гланцов перлен ефект на робата, ръчно рисувани аниме очи, златен филигран",
+          "desc": "Ефирна аниме магьосница, левитираща в центъра на вихрушка от кристали. Прозрачните кристални елементи са принтирани от специална оптична смола и тонирани в аметистово виолетово. Златните детайли по одеждите са положени с четка размер 000."
+        },
+        "en": {
+          "name": "Elara · Sorceress of Astrella",
+          "franchise": "Astrella Lore / Original Anime",
+          "finish": "Pearl shimmer robe finish, hand-painted anime eyes, gold filigree",
+          "desc": "Ethereal anime sorceress floating amid a whirlwind of crystals. The translucent crystal shards are printed using specialized optical resin and tinted amethyst violet. Intricate gold robe trims are hand-applied using size 000 micro-brushes."
+        }
+      },
+      "photos": [
+        {
+          "src": "/assets/anime-sorceress.jpg",
+          "title": {
+            "bg": "Фронтален ракурс с кристална магия",
+            "en": "Levitating Crystal Magic"
+          }
+        },
+        {
+          "src": "/assets/anime-sorceress.jpg",
+          "title": {
+            "bg": "Лице и златен филигран",
+            "en": "Face & Gold Filigree"
+          }
+        },
+        {
+          "src": "/assets/anime-sorceress.jpg",
+          "title": {
+            "bg": "Прозрачни кристали",
+            "en": "Optical Tinted Resin"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gothic-crusader",
+      "codeId": "PNP-004",
+      "category": "fantasy",
+      "scale": "1/10 (22 cm с основа)",
+      "tech": "8K Смола + Микро-текстурирана основа",
+      "timeHours": 31,
+      "cover": "/assets/gothic-crusader.jpg",
+      "i18n": {
+        "bg": {
+          "name": "The Iron Paladin · Lord of Cinder",
+          "franchise": "Dark Souls / Elden Ring Vibe",
+          "finish": "Non-Metallic Metal (NMM), ефекти на корозия и ръжда, светещи сини руни",
+          "desc": "Тъмен паладин от тежки битки. Острието на меча носи древни ледени руни с плавен OSL (Object Source Lighting) ефект. Основата включва калдъръм, изсъхнал мъх и микроскопични черепи за пълно потапяне в мрачния свят."
+        },
+        "en": {
+          "name": "The Iron Paladin · Lord of Cinder",
+          "franchise": "Dark Souls / Elden Ring Vibe",
+          "finish": "Non-Metallic Metal (NMM), weathering & rust effects, glowing blue runes",
+          "desc": "Hardened dark paladin weathered by battle. The sword blade radiates cold runic power through smooth OSL (Object Source Lighting). The base features cobblestones, dry moss, and micro-skulls for complete immersion."
+        }
+      },
+      "photos": [
+        {
+          "src": "/assets/gothic-crusader.jpg",
+          "title": {
+            "bg": "Боен ракурс с меч и щит",
+            "en": "Battle Ready Stance"
+          }
+        },
+        {
+          "src": "/assets/gothic-crusader.jpg",
+          "title": {
+            "bg": "Руническо сияние по острието",
+            "en": "Runic Blade Glow"
+          }
+        },
+        {
+          "src": "/assets/gothic-crusader.jpg",
+          "title": {
+            "bg": "Основа с павета и черепи",
+            "en": "Base Cobblestones & Skulls"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scifi-titan-mech",
+      "codeId": "PNP-005",
+      "category": "games",
+      "scale": "1/12 (26 cm тежка артилерия)",
+      "tech": "Хибриден 8K SLA + Инженерен FDM за ставите",
+      "timeHours": 48,
+      "cover": "/assets/scifi-titan-mech.jpg",
+      "i18n": {
+        "bg": {
+          "name": "Ironclad-07 · Vanguard Class Titan",
+          "franchise": "Titanfall / Mecha Frontier",
+          "finish": "Индустриално състаряване (Weathering), предупредителни ивици, чипинг",
+          "desc": "Тежък боен механоид с над 35 индивидуално принтирани и сглобени компонента. Използвана е многопластова техника на олющена боя (hairspray chipping), засъхнала смазка около хидравличните бутала и предупредителни маркировки."
+        },
+        "en": {
+          "name": "Ironclad-07 · Vanguard Class Titan",
+          "franchise": "Titanfall / Mecha Frontier",
+          "finish": "Industrial weathering, safety hazard stripes, chipping medium & washes",
+          "desc": "Heavy combat mech constructed from over 35 individually printed and fitted parts. Features multi-layered chipped paint weathering, realistic hydraulic oil stains, hazard stripes, and high-precision micro decals."
+        }
+      },
+      "photos": [
+        {
+          "src": "/assets/scifi-titan-mech.jpg",
+          "title": {
+            "bg": "Пълен боен изглед",
+            "en": "Full Combat View"
+          }
+        },
+        {
+          "src": "/assets/scifi-titan-mech.jpg",
+          "title": {
+            "bg": "Ракетен модул и роторна картечница",
+            "en": "Missile Pod & Gatling"
+          }
+        },
+        {
+          "src": "/assets/scifi-titan-mech.jpg",
+          "title": {
+            "bg": "Метална табелка и индустриална основа",
+            "en": "Plaque & Industrial Base"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eldritch-demon",
+      "codeId": "PNP-006",
+      "category": "fantasy",
+      "scale": "1/6 (35 cm масивен бюст & тяло)",
+      "tech": "8K SLA Смола с висока плътност",
+      "timeHours": 50,
+      "cover": "/assets/eldritch-demon.jpg",
+      "i18n": {
+        "bg": {
+          "name": "Arch-Fiend Ignis · Underworld General",
+          "franchise": "Diablo / DOOM Eternal Vibe",
+          "finish": "Червен и оранжев OSL лава ефект, овъглена броня, димни акценти",
+          "desc": "Мащабна и свирепа фигура на демоничен пълководец. Разполага с горяща магмена глефа, излъчваща реалистично топло сияние върху тялото и бронята на героя. Всяка жилка и пукнатина е подчертана с наситени пигменти."
+        },
+        "en": {
+          "name": "Arch-Fiend Ignis · Underworld General",
+          "franchise": "Diablo / DOOM Eternal Vibe",
+          "finish": "Red & orange OSL lava effects, charred bone armor, smoke base",
+          "desc": "Massive demonic warlord statue wielding a blazing lava glaive that casts dynamic warm light reflections across charred armor and muscular anatomy. Rich pigments and washes accentuate every fissure and vein."
+        }
+      },
+      "photos": [
+        {
+          "src": "/assets/eldritch-demon.jpg",
+          "title": {
+            "bg": "Огнена глефа и огнена броня",
+            "en": "Molten Glaive & Armor"
+          }
+        },
+        {
+          "src": "/assets/eldritch-demon.jpg",
+          "title": {
+            "bg": "Рога и демонско изражение",
+            "en": "Horns & Demonic Visage"
+          }
+        },
+        {
+          "src": "/assets/eldritch-demon.jpg",
+          "title": {
+            "bg": "Пепелна диорама",
+            "en": "Ashen Ruins Diorama"
+          }
+        }
+      ]
+    },
+    {
+      "id": "laser-mandala",
+      "codeId": "PNP-007",
+      "category": "laser",
+      "scale": "45 x 45 cm (Дебелина 32 мм)",
+      "tech": "Прецизно лазерно рязане & гравиране (0.05mm фокус)",
+      "timeHours": 22,
+      "cover": "/assets/laser-mandala.jpg",
+      "i18n": {
+        "bg": {
+          "name": "Nexus Mandala · 8-Layer Woodcraft",
+          "franchise": "Стенно Изкуство & Декор",
+          "finish": "Масивен орех, брезов шперплат, натурално ленено масло и байц",
+          "desc": "Осемслойно релефно стенно пано, съчетаващо свещена геометрия с кибернетични мотиви. Всеки слой дърво е лазерно изрязан с микроскопична точност и ръчно омаслен с натурални екологични масла за дълбок контраст."
+        },
+        "en": {
+          "name": "Nexus Mandala · 8-Layer Woodcraft",
+          "franchise": "Wall Art & Interior Decor",
+          "finish": "Solid walnut, birch ply, natural linseed oil & organic wood stains",
+          "desc": "Eight-layer architectural relief wall art fusing sacred geometry with cyberpunk circuitry. Every wood layer is laser-cut with pinpoint precision and hand-oiled using organic stains to create mesmerizing depth and contrast."
+        }
+      },
+      "photos": [
+        {
+          "src": "/assets/laser-mandala.jpg",
+          "title": {
+            "bg": "Многослойна перспектива",
+            "en": "Multi-Layered Perspective"
+          }
+        },
+        {
+          "src": "/assets/laser-mandala.jpg",
+          "title": {
+            "bg": "Микро-гравирани кибер пътечки",
+            "en": "Micro-Engraved Circuitry"
+          }
+        },
+        {
+          "src": "/assets/laser-mandala.jpg",
+          "title": {
+            "bg": "Дървесна текстура и финиш",
+            "en": "Natural Wood Grain Finish"
+          }
+        }
+      ]
+    },
+    {
+      "id": "custom-3d-sculpt",
+      "codeId": "PNP-008",
+      "category": "modeling",
+      "scale": "Дигитален модел (Готов за печат)",
+      "tech": "ZBrush, Blender, Sub-division sculpting, Оптимизация на топологията",
+      "timeHours": 60,
+      "cover": "/assets/workshop-modeling.jpg",
+      "i18n": {
+        "bg": {
+          "name": "Beastmaster Sculpt · Digital Master",
+          "franchise": "Индивидуален проект / Персонаж по идея",
+          "finish": "Тестван модел с кухи секции, отводнителни отвори и ключови сглобки",
+          "desc": "Пълен цикъл на 3D моделиране: от 2D скица и референция до анатомично изграден персонаж с милиони полигони. Включва прецизно разрязване на части за лесен печат и сглобяване със заключващи щифтове (keys)."
+        },
+        "en": {
+          "name": "Beastmaster Sculpt · Digital Master",
+          "franchise": "Custom Project / Idea to Concept",
+          "finish": "Hollowed resin-ready test sculpt with drain holes and locking keys",
+          "desc": "Full 3D modeling cycle: from concept sketch to high-density anatomical digital sculpt with millions of polygons. Split into optimized modular parts with locking keys for flawless resin 3D printing."
+        }
+      },
+      "photos": [
+        {
+          "src": "/assets/workshop-modeling.jpg",
+          "title": {
+            "bg": "Работен процес в ZBrush",
+            "en": "ZBrush Digital Workflow"
+          }
+        },
+        {
+          "src": "/assets/workshop-modeling.jpg",
+          "title": {
+            "bg": "Топология и полигонална мрежа",
+            "en": "Topology & Polygonal Mesh"
+          }
+        }
+      ]
+    }
+  ],
+  "servicesData": [
+    {
+      "id": "print-3d",
+      "icon": "cube",
+      "accent": "cyan",
+      "i18n": {
+        "bg": {
+          "title": "3D Принтиране",
+          "desc": "Свръхдетайлен 8K фотополимерен печат (SLA) за фигури и миниатюри, както и прецизен FDM печат за по-големи конструкции."
+        },
+        "en": {
+          "title": "3D Printing",
+          "desc": "Ultra-sharp 8K resin printing (SLA) for fine miniatures, plus heavy-duty FDM printing for larger props and dioramas."
+        }
+      }
+    },
+    {
+      "id": "hand-painting",
+      "icon": "brush",
+      "accent": "amber",
+      "i18n": {
+        "bg": {
+          "title": "Ръчно Оцветяване & Аерограф",
+          "desc": "Майсторско оцветяване с професионални акрили, градиенти с аерограф, сенки, изветряне, NMM и защитен UV лак."
+        },
+        "en": {
+          "title": "Hand Painting & Airbrushing",
+          "desc": "Master painter finishes with acrylics, smooth airbrush gradients, shading, weathering, NMM, and protective UV sealants."
+        }
+      }
+    },
+    {
+      "id": "modeling-3d",
+      "icon": "pen",
+      "accent": "purple",
+      "i18n": {
+        "bg": {
+          "title": "3D Моделиране & Скулптуриране",
+          "desc": "Създаване на 3D модели по ваши референции, снимки или идеи, оптимизирани специално за качествен печат."
+        },
+        "en": {
+          "title": "3D Modeling & Sculpting",
+          "desc": "Custom character creation based on your concept art, photo references, or tabletop miniatures, optimized for clean printing."
+        }
+      }
+    },
+    {
+      "id": "laser-engraving",
+      "icon": "target",
+      "accent": "emerald",
+      "i18n": {
+        "bg": {
+          "title": "Лазерно Гравиране & Рязане",
+          "desc": "Прецизна лазерна обработка на масивно дърво, плексиглас, плакети и многослойни арт декорации."
+        },
+        "en": {
+          "title": "Laser Engraving & Cutting",
+          "desc": "High-precision laser processing of hardwoods, acrylics, plaques, and multi-layered architectural relief panels."
+        }
+      }
+    }
+  ],
+  "workshopSteps": [
+    {
+      "step": "01",
+      "img": "/assets/workshop-modeling.jpg",
+      "i18n": {
+        "bg": {
+          "title": "3D Моделиране & Подготовка",
+          "desc": "Създаваме или оптимизираме 3D модела, задаваме кухини за олекотяване и поставяме прецизни микро-опори под ъгъл."
+        },
+        "en": {
+          "title": "3D Modeling & Pre-Flight",
+          "desc": "We sculpt or optimize the 3D model, create hollow interiors to reduce weight, and place ultra-fine angled supports."
+        }
+      }
+    },
+    {
+      "step": "02",
+      "img": "/assets/workshop-printers.jpg",
+      "i18n": {
+        "bg": {
+          "title": "8K Фотополимерен Печат",
+          "desc": "Принтираме с екстремна резолюция от 25-30 микрона слой по слой в контролирана среда на нашите SLA системи."
+        },
+        "en": {
+          "title": "8K Resin 3D Printing",
+          "desc": "Printing at an extreme 25-30 micron layer resolution in a climate-controlled environment on our SLA resin arrays."
+        }
+      }
+    },
+    {
+      "step": "03",
+      "img": "/assets/workshop-printers.jpg",
+      "i18n": {
+        "bg": {
+          "title": "Измиване, Почистване & Curing",
+          "desc": "Ултразвуково измиване в изопропилов алкохол, отстраняване на опорите, шлайфане и дълбока UV полимеризация."
+        },
+        "en": {
+          "title": "Wash, Cure & Surface Prep",
+          "desc": "Ultrasonic IPA wash bath, surgical support removal, gentle sanding, and multi-wavelength UV curing chamber."
+        }
+      }
+    },
+    {
+      "step": "04",
+      "img": "/assets/workshop-airbrush.jpg",
+      "i18n": {
+        "bg": {
+          "title": "Грундиране & Ръчно Оцветяване",
+          "desc": "Аерографно грундиране със зенитни сенки, последвано от часове микро-рисуване на очи, текстури, метали и кожа."
+        },
+        "en": {
+          "title": "Priming & Master Painting",
+          "desc": "Airbrush zenithal priming followed by intensive micro-brushing for expressive eyes, skin tones, metals, and cloth."
+        }
+      }
+    },
+    {
+      "step": "05",
+      "img": "/assets/workshop-airbrush.jpg",
+      "i18n": {
+        "bg": {
+          "title": "Защитен Лак & Финална Сглобка",
+          "desc": "Полагане на защитен UV матов или сатенен лак за трайност на цветовете и монтаж върху стабилна диорама."
+        },
+        "en": {
+          "title": "Sealing & Final Presentation",
+          "desc": "Application of museum-grade UV matte or satin protective sealants and assembly onto solid diorama plinths."
+        }
+      }
+    }
+  ],
+  "teamData": [
+    {
+      "phone": "+359 898 624 880",
+      "phoneHref": "tel:+359898624880",
+      "accent": "cyan",
+      "i18n": {
+        "bg": {
+          "name": "Пейо Видев",
+          "shortName": "Пейо",
+          "role": "3D Печат & Инженеринг",
+          "desc": "Специалист по 8K смолен и FDM печат, слайсинг оптимизация, подготовка на сложни геометрии и хардуерна прецизност."
+        },
+        "en": {
+          "name": "Peyo Videv",
+          "shortName": "Peyo",
+          "role": "3D Printing & Engineering",
+          "desc": "Specialist in 8K SLA resin and FDM printing, slicing calibration, complex support placement, and mechanical precision."
+        }
+      }
+    },
+    {
+      "phone": "+359 885 852 169",
+      "phoneHref": "tel:+359885852169",
+      "accent": "amber",
+      "i18n": {
+        "bg": {
+          "name": "Христо Станилов",
+          "shortName": "Христо",
+          "role": "Художник & Аерография",
+          "desc": "Майстор на четката и аерографа с фокус върху фините преливки, NMM светлинни ефекти, състаряване и реалистични текстури."
+        },
+        "en": {
+          "name": "Hristo Stanilov",
+          "shortName": "Hristo",
+          "role": "Artist & Master Painter",
+          "desc": "Master of brush and airbrushing, specializing in smooth gradient transitions, NMM light effects, weathering, and life-like textures."
+        }
+      }
+    }
+  ],
+  "translations": {
+    "bg": {
+      "navHome": "Начало",
+      "navCollection": "Колекция",
+      "navServices": "Услуги",
+      "navWorkshop": "Работилничка",
+      "navAbout": "За Нас",
+      "navContact": "Контакти",
+      "quickQuote": "Запитване ↗",
+      "heroBadge": "ОТ 2021г. В СОФИЯ, БЪЛГАРИЯ",
+      "heroTitlePrefix": "Тук изкуството среща",
+      "heroTitleHighlight": "съвършените технологии",
+      "heroSubtitle": "Превръщаме любими герои от игри, филми и аниме в неповторими 3D колекционерски фигурки, диорами и персонализирани арт произведения.",
+      "btnExplore": "Разгледайте Колекцията ↓",
+      "btnOrderCustom": "Поръчайте фигурка по идея ↗",
+      "sidebarCollection": "КОЛЕКЦИЯТА",
+      "sidebarCategories": "Категории",
+      "sidebarAll": "Всички",
+      "sidebarWorkshopKicker": "ОТ АТЕЛИЕТО",
+      "sidebarWorkshopTitle": "Как творим",
+      "sidebarWorkshopDesc": "Вижте процеса от дигиталния файл до ръчно изрисуваната фигурка.",
+      "sidebarWorkshopBadge": "Работен процес",
+      "sidebarTeamKicker": "ЕКИП",
+      "sidebarFollow": "ПОСЛЕДВАЙТЕ НИ",
+      "collectionTitle": "Избрана Колекция",
+      "collectionSubtitle": "Всяка фигурка е уникат, изработен с 8K резолюция и ръчно оцветен до най-малкия детайл.",
+      "searchPlaceholder": "Търсене по ID (напр. PNP-001) или име, игра, технология…",
+      "allFilter": "Всички",
+      "filterShowing": "Показване на",
+      "filterOf": "от",
+      "filterProjects": "проекта",
+      "pageLabel": "Стр.",
+      "pagePrev": "Предишна",
+      "pageNext": "Следваща",
+      "noResults": "Няма открити фигурки за това търсене или ID.",
+      "noResultsHint": "Опитайте с друго ID (напр. PNP-001) или изчистете филтрите.",
+      "photosBadge": "снимки",
+      "quickView": "Преглед",
+      "idLabel": "ID:",
+      "modalScale": "Мащаб:",
+      "modalTech": "Технология:",
+      "modalFinish": "Оцветяване:",
+      "modalTime": "Време за изработка:",
+      "modalHours": "часа",
+      "modalOrderBtn": "Поръчай подобен проект ↗",
+      "modalCopyLink": "Копирай линк",
+      "modalLinkCopied": "Линкът е копиран в клипборда!",
+      "modalClose": "Затвори",
+      "zoomHint": "Клик за уголемяване / мащабиране",
+      "galleryTitle": "ГАЛЕРИЯ ОТ РАКУРСИ:",
+      "modalVideoTitle": "ВИДЕО ПРЕГЛЕД:",
+      "modalWatchYoutube": "Гледай в YouTube ↗",
+      "modalWatchVideo": "▶ Гледай видеото ↗",
+      "videoBadge": "Видео",
+      "servicesTitle": "Нашите Услуги",
+      "servicesSubtitle": "Комплексни решения от идея и скица до готов колекционерски шедьовър.",
+      "workshopTitle": "В Работилничката",
+      "workshopSubtitle": "Потопете се в атмосферата на студиото и вижте всеки етап от трансформацията.",
+      "aboutTitle": "Хората зад Print & Paint",
+      "aboutSubtitle": "Ние сме Пейо и Христо — обединени от страстта към технологичната прецизност и изкуството на детайла.",
+      "contactTitle": "Направете Вашата Поръчка",
+      "contactSubtitle": "Имате идея за любим герой, миниатюра за настолна игра или уникален подарък? Свържете се с нас!",
+      "contactStudioTitle": "Print & Paint Studio",
+      "contactStudioDesc": "София, България · Изпращаме с Еконт и Спиди до всяка точка на България и Европа с опция за преглед преди плащане.",
+      "contactDirectCall": "Или ни се обадете директно:",
+      "contactEmailLabel": "Имейл:",
+      "formName": "Вашето Име *",
+      "formEmail": "Имейл адрес *",
+      "formPhone": "Телефонен номер *",
+      "formProjectId": "Референтен проект / ID",
+      "formProjectIdHint": "(Автоматично попълнено при клик на фигурка или въведете ръчно)",
+      "formService": "Желана услуга *",
+      "formServiceOpt1": "3D Принтиране и Оцветяване на фигурка",
+      "formServiceOpt2": "Само 3D Принтиране (готов за боя)",
+      "formServiceOpt3": "3D Моделиране по идея",
+      "formServiceOpt4": "Лазерно гравиране / рязане",
+      "formServiceOpt5": "Друг персонализиран проект",
+      "formSize": "Приблизителен размер / мащаб",
+      "formMessage": "Описание на идеята и детайли *",
+      "formFile": "Прикачете файл или снимка (STL, OBJ, JPG, PNG, PDF)",
+      "formFileText": "Влачете файлове тук или кликнете за избор",
+      "formFileHint": "До 5 файла, макс 10 MB общо",
+      "formSubmit": "Изпратете Запитването ↗",
+      "formSending": "Изпращане на съобщението…",
+      "formSuccess": "Благодарим Ви! Вашето запитване беше изпратено успешно към contact@printnpaint.net. Ще се свържем с Вас в най-кратък срок.",
+      "orderTemplatePrefix": "Здравейте! Искам да поръчам фигурка по референтно ID:",
+      "orderTemplateSuffix": "Моля да се свържете с мен с оферта за изработка и срок.",
+      "placeholderProjectId": "напр. PNP-001 или кликнете 'Поръчай' от фигурката",
+      "placeholderName": "Иван Иванов",
+      "placeholderPhone": "+359 8...",
+      "placeholderEmail": "ivan@example.com",
+      "placeholderSize": "напр. 20 см / 1:8",
+      "placeholderMessage": "Разкажете ни за фигурката, желания персонаж, цветове, срок...",
+      "footerAbout": "Професионално 3D принтиране, художествено оцветяване, лазерно гравиране и персонализирани скулптури в София, България.",
+      "footerLocation": "София, жк. Надежда / Лозенец · Доставки с Еконт & Спиди",
+      "footerRights": "Всички права запазени.",
+      "footerDevBy": "Изработено от",
+      "footerTop": "Нагоре ↑"
+    },
+    "en": {
+      "navHome": "Home",
+      "navCollection": "Collection",
+      "navServices": "Services",
+      "navWorkshop": "Workshop",
+      "navAbout": "About Us",
+      "navContact": "Contact",
+      "quickQuote": "Get a Quote ↗",
+      "heroBadge": "SINCE 2021 IN SOFIA, BULGARIA",
+      "heroTitlePrefix": "Where art meets",
+      "heroTitleHighlight": "cutting-edge technology",
+      "heroSubtitle": "We transform iconic gaming, anime, and cinematic characters into one-of-a-kind 3D printed collectible statues, dioramas, and custom artisan works.",
+      "btnExplore": "Explore Collection ↓",
+      "btnOrderCustom": "Order Custom Figure ↗",
+      "sidebarCollection": "THE COLLECTION",
+      "sidebarCategories": "Categories",
+      "sidebarAll": "All",
+      "sidebarWorkshopKicker": "FROM THE STUDIO",
+      "sidebarWorkshopTitle": "How We Craft",
+      "sidebarWorkshopDesc": "Explore our process from digital sculpture to fully painted figurine.",
+      "sidebarWorkshopBadge": "Workflow Process",
+      "sidebarTeamKicker": "TEAM",
+      "sidebarFollow": "FOLLOW US",
+      "collectionTitle": "Featured Collection",
+      "collectionSubtitle": "Each statue is a singular work of art, printed in 8K resolution and meticulously hand-painted down to the finest micro-detail.",
+      "searchPlaceholder": "Search by ID (e.g. PNP-001) or character, game, technology…",
+      "allFilter": "All",
+      "filterShowing": "Showing",
+      "filterOf": "of",
+      "filterProjects": "projects",
+      "pageLabel": "Page",
+      "pagePrev": "Prev",
+      "pageNext": "Next",
+      "noResults": "No figurines match your search query or ID.",
+      "noResultsHint": "Try another ID (e.g. PNP-001) or clear the filters.",
+      "photosBadge": "photos",
+      "quickView": "View",
+      "idLabel": "ID:",
+      "modalScale": "Scale:",
+      "modalTech": "Technology:",
+      "modalFinish": "Finish:",
+      "modalTime": "Craft Time:",
+      "modalHours": "hours",
+      "modalOrderBtn": "Request this Project ↗",
+      "modalCopyLink": "Copy Link",
+      "modalLinkCopied": "Direct link copied to clipboard!",
+      "modalClose": "Close",
+      "zoomHint": "Click to zoom in / scale view",
+      "galleryTitle": "ANGLE GALLERY:",
+      "modalVideoTitle": "VIDEO PREVIEW:",
+      "modalWatchYoutube": "Watch on YouTube ↗",
+      "modalWatchVideo": "▶ Watch Video ↗",
+      "videoBadge": "Video",
+      "servicesTitle": "Our Services",
+      "servicesSubtitle": "Full-cycle solutions from digital sketch to museum-grade collectible masterpiece.",
+      "workshopTitle": "Inside The Workshop",
+      "workshopSubtitle": "Step into our maker studio and discover every phase of production.",
+      "aboutTitle": "The Craftsmen Behind Print & Paint",
+      "aboutSubtitle": "We are Peyo and Hristo — united by our passion for technological perfection and artistic detail.",
+      "contactTitle": "Place Your Custom Order",
+      "contactSubtitle": "Have a favorite character in mind, a tabletop gaming project, or need a truly unique gift? Reach out to us!",
+      "contactStudioTitle": "Print & Paint Studio",
+      "contactStudioDesc": "Sofia, Bulgaria · Shipping nationwide and across Europe with trackable shipping and inspection prior to payment.",
+      "contactDirectCall": "Or call us directly:",
+      "contactEmailLabel": "Email:",
+      "formName": "Full Name *",
+      "formEmail": "Email Address *",
+      "formPhone": "Phone Number *",
+      "formProjectId": "Project Reference / ID",
+      "formProjectIdHint": "(Automatically filled on figure click, or enter manually)",
+      "formService": "Selected Service *",
+      "formServiceOpt1": "3D Printing & Hand Painting Figurine",
+      "formServiceOpt2": "3D Printing Only (Raw / Ready to Paint)",
+      "formServiceOpt3": "Custom 3D Sculpting",
+      "formServiceOpt4": "Laser Cutting / Engraving",
+      "formServiceOpt5": "Other Custom Project",
+      "formSize": "Estimated Size / Scale",
+      "formMessage": "Project Description & Specifics *",
+      "formFile": "Attach model or photo (STL, OBJ, JPG, PNG, PDF)",
+      "formFileText": "Drag files here or click to browse",
+      "formFileHint": "Up to 5 files, 10 MB total",
+      "formSubmit": "Submit Order Request ↗",
+      "formSending": "Sending your request…",
+      "formSuccess": "Thank you! Your request has been sent to contact@printnpaint.net. We will get back to you within 24 hours.",
+      "orderTemplatePrefix": "Hello! I would like to order a figure matching Reference ID:",
+      "orderTemplateSuffix": "Please reach out with pricing and timeframe details.",
+      "placeholderProjectId": "e.g. PNP-001 or click 'Order' on a figurine",
+      "placeholderName": "John Doe",
+      "placeholderPhone": "+359 8... or intl format",
+      "placeholderEmail": "john@example.com",
+      "placeholderSize": "e.g. 20 cm / 1:8 scale",
+      "placeholderMessage": "Tell us about the figurine, favorite character, desired colors, deadline...",
+      "footerAbout": "Professional 3D printing, artisan hand painting, laser engraving, and custom sculptures in Sofia, Bulgaria.",
+      "footerLocation": "Sofia, Bulgaria · Fast delivery with Econt & Speedy",
+      "footerRights": "All rights reserved.",
+      "footerDevBy": "Crafted by",
+      "footerTop": "Top ↑"
+    }
+  }
+}

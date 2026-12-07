@@ -1,0 +1,17 @@
+{
+  "name": "printnpaint.net",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "admin": "vite --open /admin/",
+    "build": "vite build",
+    "pack:update": "powershell -ExecutionPolicy Bypass -File scripts/pack.ps1 -Mode update",
+    "pack:full": "powershell -ExecutionPolicy Bypass -File scripts/pack.ps1 -Mode full",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.3.0"
+  }
+}
